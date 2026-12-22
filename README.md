@@ -35,8 +35,15 @@ düzeltmiştir; site herhangi bir sunucu/PHP gerektirmeden, salt statik dosya ol
   - Başlıklardaki ve footer'daki "Media Fabric" marka metinleri düzeltildi
   - Menüdeki şablon demo linkleri (yorum içindeki `index-version*`, "Dropdown Level" vb.) silindi
   - HTTrack "Mirrored from" yorumları temizlendi
-  - Hiçbir sayfada kullanılmayan 5 `timthumb` görseli ve bayat sayfa kopyaları (`eski/`),
+  - Kullanılmayan 5 `timthumb` görseli ve bayat sayfa kopyaları (`eski/`),
     `_notes/`, boş `cgi-bin/` silindi
+- **TimThumb önbelleği tamamen kaldırıldı:** Orijinal sitede `timthumb.php?src=...` script'i
+  görselleri küçültüyordu; yedekte bu önbellek dosyaları `timthumb25ce.png` gibi anlamsız
+  adlarla duruyordu. Her biri sorgu parametresindeki orijinal yoluna taşındı (ör.
+  `timthumbdccf.png?src=images/kanallar/tgrt.png` → `images/kanallar/tgrt.png`) ve HTML
+  referansları güncellendi. Orijinali diskte zaten var olan 29 önbellek dosyası silindi,
+  105 dosya anlamlı adlarına kavuştu. Böylece güvenlik açığıyla ünlü TimThumb script'inden
+  kalma tek bir dosya bile kalmadı.
 - `eskiler/old/index.html` içindeki `setup.jpg` referansı yedekte hiç bulunmadığı için bozuk haliyle bırakıldı (Flash dönemi artığı).
 - PHP iletişim formu (`iletisim.html`) statik arşivde çalışmaz; sadece form görünümü durur.
 - Şablon (Media Fabric demo) bağlantıları HTML yorumu içinde durduğundan olduğu gibi bırakıldı.
