@@ -20,7 +20,6 @@ düzeltmiştir; site herhangi bir sunucu/PHP gerektirmeden, salt statik dosya ol
 | Referanslar (kategori filtreleri) | `referanslar-<kategori>.html` (turizm, gida, egitim, mobilya, yardim-kurumlari, tekstil, insaat, saglik) |
 | İletişim | `iletisim.html` |
 
-- `eski/` — yedekten çıkan bayat kopyalar (eski TV Spot sürümleri, HTTrack'in kaydettiği 404 sayfası)
 - `eskiler/` — sitenin confecto.de öncesine ait çok daha eski sürümleri (Flash döneminden kalma)
 
 ## Dönüştürme Notları
@@ -31,6 +30,14 @@ düzeltmiştir; site herhangi bir sunucu/PHP gerektirmeden, salt statik dosya ol
 - Ana sayfa ve bazı eski sürüm sayfaların menüsünde eksik olan **TV SPOT** ve **REFERANSLAR**
   menü öğeleri tamamlandı.
 - Orijinalinde de bozuk olan `apple-icon.html` (404) bağlantıları kaldırıldı.
+- Siteyle alakasız öğeler temizlendi:
+  - Header'daki **Media Fabric** (CMS satıcısı) Facebook/Twitter ikonları kaldırıldı
+  - Başlıklardaki ve footer'daki "Media Fabric" marka metinleri düzeltildi
+  - Menüdeki şablon demo linkleri (yorum içindeki `index-version*`, "Dropdown Level" vb.) silindi
+  - HTTrack "Mirrored from" yorumları temizlendi
+  - Hiçbir sayfada kullanılmayan 5 `timthumb` görseli ve bayat sayfa kopyaları (`eski/`),
+    `_notes/`, boş `cgi-bin/` silindi
+- `eskiler/old/index.html` içindeki `setup.jpg` referansı yedekte hiç bulunmadığı için bozuk haliyle bırakıldı (Flash dönemi artığı).
 - PHP iletişim formu (`iletisim.html`) statik arşivde çalışmaz; sadece form görünümü durur.
 - Şablon (Media Fabric demo) bağlantıları HTML yorumu içinde durduğundan olduğu gibi bırakıldı.
 - Harici video bağlantıları (YouTube/Vimeo) ve sosyal medya linkler aktiftir.
